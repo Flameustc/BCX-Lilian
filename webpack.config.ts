@@ -6,7 +6,7 @@ import TerserPlugin from "terser-webpack-plugin";
 import { CleanWebpackPlugin } from "clean-webpack-plugin";
 
 import packageJson from "./package.json";
-import simpleGit from "simple-git";
+import { simpleGit } from "simple-git";
 
 const WEBPACK_DEV_SERVER_PORT = 8082;
 
