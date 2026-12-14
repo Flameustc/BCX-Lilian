@@ -22,7 +22,7 @@
 		"bondage-club-mod-sdk": "^1.2.0",
 		"lodash-es": "^4.17.21",
 		"safe-buffer": "5.2.1",
-		"sha.js": "2.4.11",
+		"sha.js": "2.4.12",
 		"zod": "^3.22.4"
 	},
 	"devDependencies": {
@@ -50,7 +50,7 @@
 		"nanoid": "^3.3.6",
 		"portfinder": "^1.0.32",
 		"puppeteer": "^24.1.1",
-		"simple-git": "^3.20.0",
+		"simple-git": "^4.0.1",
 		"terser-webpack-plugin": "^5.3.9",
 		"ts-jest": "^29.1.1",
 		"ts-loader": "^9.5.0",
@@ -61,6 +61,19 @@
 		"webpack": "^5.89.0",
 		"webpack-cli": "^6.0.1",
 		"webpack-dev-server": "^5.2.0"
+	},
+	"resolutions": {
+		"@eslint/plugin-kit": "0.3.5",
+		"basic-ftp": "6.2.6",
+		"body-parser": "1.20.9",
+		"ip-address": "10.7.7",
+		"on-headers": "1.1.0",
+		"path-to-regexp": "0.1.13",
+		"qs": "6.16.3",
+		"serialize-javascript": "7.1.5",
+		"uuid": "11.1.1",
+		"websocket-driver": "0.8.3",
+		"ws": "8.23.2"
 	},
 	"packageManager": "yarn@1.22.19+sha1.4ba7fc5c6e704fce2066ecbfb0b0d8976fe62447"
 }
